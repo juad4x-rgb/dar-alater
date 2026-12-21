@@ -1,0 +1,203 @@
+{
+  "generated": "scripts/gen-manifests.mjs",
+  "assets": [
+    {
+      "slug": "dior-sauvage",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/elegant-dior-sauvage-perfume-bottle-on-display-37523398/",
+      "image": "https://images.pexels.com/photos/37523398/pexels-photo-37523398.jpeg",
+      "credit": "Christopher Welsch Leveroni / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "bleu-de-chanel",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/black-and-silver-perfume-bottle-11216321/",
+      "image": "https://images.pexels.com/photos/11216321/pexels-photo-11216321.jpeg",
+      "credit": "Keifer Costa / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "ysl-libre",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/perfume-aesthetic-14466493/",
+      "image": "https://images.pexels.com/photos/14466493/pexels-photo-14466493.jpeg",
+      "credit": "god picture / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "armani-stronger",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/dolce-and-gabbana-perfume-bottle-1961795/",
+      "image": "https://images.pexels.com/photos/1961795/pexels-photo-1961795.jpeg",
+      "credit": "Valeria Boltneva / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "creed-aventus",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/elegant-perfume-bottle-on-dark-fabric-background-36779953/",
+      "image": "https://images.pexels.com/photos/36779953/pexels-photo-36779953.jpeg",
+      "credit": "Suhas Hanjar / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "tom-ford-oud-wood",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/elegant-oud-mood-perfume-bottle-closeup-38721543/",
+      "image": "https://images.pexels.com/photos/38721543/pexels-photo-38721543.jpeg",
+      "credit": "McFollis / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "versace-eros",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/a-perfume-in-a-glass-bottle-10200708/",
+      "image": "https://images.pexels.com/photos/10200708/pexels-photo-10200708.jpeg",
+      "credit": "Maiar Saeed / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "lattafa-khamrah",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/luxury-perfume-bottle-on-elegant-boxes-36801963/",
+      "image": "https://images.pexels.com/photos/36801963/pexels-photo-36801963.jpeg",
+      "credit": "Malcolm Garret / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "layl-sarmada",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/luxury-perfume-bottle-with-golden-bokeh-background-37127787/",
+      "image": "https://images.pexels.com/photos/37127787/pexels-photo-37127787.jpeg",
+      "credit": "Thilina Alagiyawanna / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "qamar-al-dar",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/ornate-glass-perfume-bottle-with-elegant-design-36389344/",
+      "image": "https://images.pexels.com/photos/36389344/pexels-photo-36389344.jpeg",
+      "credit": "Visuals Creative studio / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "bustan-al-sham",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/elegant-perfume-bottle-on-luxurious-fabric-36779956/",
+      "image": "https://images.pexels.com/photos/36779956/pexels-photo-36779956.jpeg",
+      "credit": "Suhas Hanjar / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "ward-al-layl",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/luxurious-perfume-bottle-on-pink-satin-with-roses-31188628/",
+      "image": "https://images.pexels.com/photos/31188628/pexels-photo-31188628.jpeg",
+      "credit": "Đậu Photograph / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "dior-jadore",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/perfume-bottle-on-table-16722501/",
+      "image": "https://images.pexels.com/photos/16722501/pexels-photo-16722501.jpeg",
+      "credit": "Đặng Thanh Tú / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "chanel-no5",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/a-bottle-of-chanel-no-5-perfume-lying-on-a-white-surface-with-flowers-22589357/",
+      "image": "https://images.pexels.com/photos/22589357/pexels-photo-22589357.jpeg",
+      "credit": "Laura Chouette / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "armani-acqua-di-gio",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/elegant-perfume-bottle-on-dark-background-31771395/",
+      "image": "https://images.pexels.com/photos/31771395/pexels-photo-31771395.jpeg",
+      "credit": "Christopher Welsch Leveroni / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "ysl-black-opium",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/half-full-bottle-of-opened-spray-perfume-7702669/",
+      "image": "https://images.pexels.com/photos/7702669/pexels-photo-7702669.jpeg",
+      "credit": "YOGESH JANGID / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "creed-silver-mountain",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/creed-brand-perfume-bottle-8516167/",
+      "image": "https://images.pexels.com/photos/8516167/pexels-photo-8516167.jpeg",
+      "credit": "Gift Habeshaw / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "tom-ford-tobacco-vanille",
+      "status": "placeholder",
+      "source": "https://www.pexels.com/photo/close-up-of-a-bottle-of-perfume-12840448/",
+      "image": "https://images.pexels.com/photos/12840448/pexels-photo-12840448.jpeg",
+      "credit": "Khulood Abdulghani / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "sarmada-amber",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/elegant-perfume-bottle-18833913/",
+      "image": "https://images.pexels.com/photos/18833913/pexels-photo-18833913.jpeg",
+      "credit": "Nicat Guseynov / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "damascus-rose",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/perfume-bottle-with-roses-in-soft-light-31095141/",
+      "image": "https://images.pexels.com/photos/31095141/pexels-photo-31095141.jpeg",
+      "credit": "anfel lanane / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "midnight-oud",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/bottle-of-perfume-12456276/",
+      "image": "https://images.pexels.com/photos/12456276/pexels-photo-12456276.jpeg",
+      "credit": "Khulood Abdulghani / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    },
+    {
+      "slug": "crystal-jasmine",
+      "status": "demo",
+      "source": "https://www.pexels.com/photo/elegant-glass-perfume-bottle-on-display-36389336/",
+      "image": "https://images.pexels.com/photos/36389336/pexels-photo-36389336.jpeg",
+      "credit": "Visuals Creative studio / Pexels",
+      "license": "Pexels License",
+      "note": "Real licensed stock photo. International = placeholder, NOT manufacturer photo. TODO_OWNER: replace with genuine shop photo before real selling."
+    }
+  ]
+}
