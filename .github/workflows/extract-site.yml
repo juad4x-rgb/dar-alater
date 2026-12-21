@@ -1,0 +1,22 @@
+name: Extract site archive
+on:
+  push:
+    paths:
+      - '.github/workflows/extract-site.yml'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract archive into repository root
+        run: |
+          mkdir -p /tmp/site
+          unzip -q dar-alater-site.zip -d /tmp/site
+          rsync -a --delete --exclude='.git/' /tmp/site/ ./
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Extract site contents'
+          git push
