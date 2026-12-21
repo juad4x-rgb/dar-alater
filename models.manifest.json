@@ -3,9 +3,9 @@
   "models": [
     {
       "slug": "dior-sauvage",
-      "modelUrl": null,
-      "modelKind": "demo-illustrative",
-      "status": "demo-illustrative",
+      "modelUrl": "/dar-alater/models/dior-sauvage.glb",
+      "modelKind": "glb-original",
+      "status": "glb-original",
       "bottleProfile": {
         "shape": "cylinder",
         "width": 1.18,
@@ -28,16 +28,16 @@
         "shoulder": 0.85,
         "glassOpacity": 0.55
       },
-      "model": "per-product illustrative bottleProfile preview (code) — NOT the brand bottle",
-      "source": "components/Bottle3D.tsx + lib/data.ts BOTTLE_PROFILES",
-      "license": "original code (MIT libraries)",
-      "note": "No GLB yet. TODO_OWNER: set modelUrl in lib/data.ts MODEL_URLS with a licensed GLB for authentic 3D."
+      "model": "/dar-alater/models/dior-sauvage.glb",
+      "source": "/dar-alater/models/dior-sauvage.glb",
+      "license": "TODO_OWNER: record GLB license",
+      "note": "Licensed GLB supplied by owner."
     },
     {
       "slug": "bleu-de-chanel",
-      "modelUrl": null,
-      "modelKind": "demo-illustrative",
-      "status": "demo-illustrative",
+      "modelUrl": "/dar-alater/models/bleu-de-chanel.glb",
+      "modelKind": "glb-original",
+      "status": "glb-original",
       "bottleProfile": {
         "shape": "square",
         "width": 1.34,
@@ -60,16 +60,16 @@
         "shoulder": 0.15,
         "glassOpacity": 0.6
       },
-      "model": "per-product illustrative bottleProfile preview (code) — NOT the brand bottle",
-      "source": "components/Bottle3D.tsx + lib/data.ts BOTTLE_PROFILES",
-      "license": "original code (MIT libraries)",
-      "note": "No GLB yet. TODO_OWNER: set modelUrl in lib/data.ts MODEL_URLS with a licensed GLB for authentic 3D."
+      "model": "/dar-alater/models/bleu-de-chanel.glb",
+      "source": "/dar-alater/models/bleu-de-chanel.glb",
+      "license": "TODO_OWNER: record GLB license",
+      "note": "Licensed GLB supplied by owner."
     },
     {
       "slug": "ysl-libre",
-      "modelUrl": null,
-      "modelKind": "demo-illustrative",
-      "status": "demo-illustrative",
+      "modelUrl": "/dar-alater/models/ysl-libre.glb",
+      "modelKind": "glb-original",
+      "status": "glb-original",
       "bottleProfile": {
         "shape": "square",
         "width": 1.22,
@@ -86,10 +86,10 @@
         "labelInk": "#e8cf8f",
         "labelAccent": "#d8b96a"
       },
-      "model": "per-product illustrative bottleProfile preview (code) — NOT the brand bottle",
-      "source": "components/Bottle3D.tsx + lib/data.ts BOTTLE_PROFILES",
-      "license": "original code (MIT libraries)",
-      "note": "No GLB yet. TODO_OWNER: set modelUrl in lib/data.ts MODEL_URLS with a licensed GLB for authentic 3D."
+      "model": "/dar-alater/models/ysl-libre.glb",
+      "source": "/dar-alater/models/ysl-libre.glb",
+      "license": "TODO_OWNER: record GLB license",
+      "note": "Licensed GLB supplied by owner."
     },
     {
       "slug": "armani-stronger",
@@ -253,9 +253,9 @@
     },
     {
       "slug": "layl-sarmada",
-      "modelUrl": null,
-      "modelKind": "demo-illustrative",
-      "status": "demo-illustrative",
+      "modelUrl": "/dar-alater/models/layl-sarmada.glb",
+      "modelKind": "glb-original",
+      "status": "glb-original",
       "bottleProfile": {
         "shape": "faceted",
         "width": 1.36,
@@ -272,10 +272,10 @@
         "labelInk": "#e8cf8f",
         "labelAccent": "#d8b96a"
       },
-      "model": "per-product illustrative bottleProfile preview (code) — NOT the brand bottle",
-      "source": "components/Bottle3D.tsx + lib/data.ts BOTTLE_PROFILES",
-      "license": "original code (MIT libraries)",
-      "note": "No GLB yet. TODO_OWNER: set modelUrl in lib/data.ts MODEL_URLS with a licensed GLB for authentic 3D."
+      "model": "/dar-alater/models/layl-sarmada.glb",
+      "source": "/dar-alater/models/layl-sarmada.glb",
+      "license": "TODO_OWNER: record GLB license",
+      "note": "Licensed GLB supplied by owner."
     },
     {
       "slug": "qamar-al-dar",
