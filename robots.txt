@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /dar-alater/admin/
+Disallow: /dar-alater/account/
+Disallow: /dar-alater/checkout/
+
+Host: https://juad4x-rgb.github.io/dar-alater/
+Sitemap: https://juad4x-rgb.github.io/dar-alater/sitemap.xml
