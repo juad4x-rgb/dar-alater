@@ -1,0 +1,22 @@
+name: fix-domain
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-domain.yml'
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fix Pages domain in OG and canonical URLs
+        run: |
+          set -e
+          grep -rlI --exclude-dir=.git --exclude='dar-alater-site.zip' --exclude='fix-domain.yml' 'juad4x-rgb.github.io' . | while read -r f; do sed -i 's/juad4x-rgb\.github\.io/maison-dor.github.io/g' "$f"; done
+          rm -rf .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "fix OG domain to maison-dor.github.io" || echo "nothing to commit"
+          git push
